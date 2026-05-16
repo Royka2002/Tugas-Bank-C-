@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Sublime Text 3 Projects/1.0.0": {
+        "runtime": {
+          "Sublime Text 3 Projects.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Sublime Text 3 Projects/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

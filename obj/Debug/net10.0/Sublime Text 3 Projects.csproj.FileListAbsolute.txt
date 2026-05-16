@@ -1,0 +1,14 @@
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\bin\Debug\net10.0\Sublime Text 3 Projects.exe
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\bin\Debug\net10.0\Sublime Text 3 Projects.deps.json
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\bin\Debug\net10.0\Sublime Text 3 Projects.runtimeconfig.json
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\bin\Debug\net10.0\Sublime Text 3 Projects.dll
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\bin\Debug\net10.0\Sublime Text 3 Projects.pdb
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\obj\Debug\net10.0\Sublime Text 3 Projects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\obj\Debug\net10.0\Sublime Text 3 Projects.AssemblyInfoInputs.cache
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\obj\Debug\net10.0\Sublime Text 3 Projects.AssemblyInfo.cs
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\obj\Debug\net10.0\Sublime Text 3 Projects.csproj.CoreCompileInputs.cache
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\obj\Debug\net10.0\Sublime Text 3 Projects.dll
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\obj\Debug\net10.0\refint\Sublime Text 3 Projects.dll
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\obj\Debug\net10.0\Sublime Text 3 Projects.pdb
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\obj\Debug\net10.0\Sublime Text 3 Projects.genruntimeconfig.cache
+C:\Users\RAYYAN\Documents\Sublime Text 3 Projects\obj\Debug\net10.0\ref\Sublime Text 3 Projects.dll
